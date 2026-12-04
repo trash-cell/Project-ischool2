@@ -1,0 +1,1 @@
+window.CREDIGUARD_API_BASE = "https://project-school-2026.vercel.app/";
